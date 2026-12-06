@@ -1,0 +1,10 @@
+# Private operational artifacts — NEVER commit to public source control
+private/
+!private/.gitkeep
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store

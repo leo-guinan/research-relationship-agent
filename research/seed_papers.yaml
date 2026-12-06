@@ -1,0 +1,66 @@
+seed_papers:
+  - id: "dreier2022depth"
+    arxiv_id: "2202.08326"
+    title: "SAT Backdoors: Depth Beats Size"
+    authors: ["Jan Dreier", "Sebastian Ordyniak", "Stefan Szeider"]
+    year: 2022
+    venue: "ESA 2022 (LIPIcs) / arXiv:2202.08326"
+    priority: "INITIAL_ASSIGNMENT"
+    cluster: "sat_backdoors_and_parameterized_complexity"
+    in_manuscript_bib: false
+
+  - id: "williams2003backdoors"
+    title: "Backdoors to Typical Case Complexity"
+    authors: ["Ryan Williams", "Carla P. Gomes", "Bart Selman"]
+    year: 2003
+    venue: "IJCAI 2003"
+    cluster: "sat_backdoors_and_parameterized_complexity"
+    in_manuscript_bib: true
+
+  - id: "gaspers2012backdoors"
+    title: "Backdoors to Satisfaction"
+    authors: ["Serge Gaspers", "Stefan Szeider"]
+    year: 2012
+    venue: "The Multivariate Algorithmic Revolution and Beyond (LNCS 7370)"
+    cluster: "sat_backdoors_and_parameterized_complexity"
+    in_manuscript_bib: true
+
+  - id: "samer2010algorithms"
+    title: "Algorithms for Propositional Model Counting"
+    authors: ["Marko Samer", "Stefan Szeider"]
+    year: 2010
+    venue: "Journal of Discrete Algorithms"
+    cluster: "treewidth_and_decomposition"
+    in_manuscript_bib: true
+
+  - id: "darwiche2002knowledge"
+    title: "A Knowledge Compilation Map"
+    authors: ["Adnan Darwiche", "Pierre Marquis"]
+    year: 2002
+    venue: "JAIR"
+    cluster: "knowledge_compilation"
+    in_manuscript_bib: true
+
+  - id: "biere2024cadical"
+    title: "CaDiCaL 2.0"
+    authors: ["Armin Biere", "Tobias Faller", "Katalin Fazekas", "Mathias Fleury", "Nils Froleyks", "Florian Pollitt"]
+    year: 2024
+    venue: "CAV 2024"
+    cluster: "incremental_cdcl"
+    in_manuscript_bib: true
+
+  - id: "xu2008satzilla"
+    title: "SATzilla: Portfolio-based Algorithm Selection for SAT"
+    authors: ["Lin Xu", "Frank Hutter", "Holger H. Hoos", "Kevin Leyton-Brown"]
+    year: 2008
+    venue: "JAIR"
+    cluster: "algorithm_selection_and_metareasoning"
+    in_manuscript_bib: true
+
+  - id: "russell1991right"
+    title: "Do the Right Thing: Studies in Limited Rationality"
+    authors: ["Stuart Russell", "Eric Wefald"]
+    year: 1991
+    venue: "MIT Press"
+    cluster: "algorithm_selection_and_metareasoning"
+    in_manuscript_bib: true

@@ -1,0 +1,112 @@
+{
+  "updated_at": "2026-12-06T19:03:38+00:00",
+  "candidates": {
+    "stefan_szeider": {
+      "candidate_id": "stefan_szeider",
+      "full_name": "Stefan Szeider",
+      "affiliation": "Algorithms and Complexity Group, Faculty of Informatics, TU Wien",
+      "cluster": "sat_backdoors_and_parameterized_complexity",
+      "seed_source": "initial_assignment:2202.08326",
+      "existing_relationship": "NO_EXISTING_RELATIONSHIP",
+      "eligibility_status": "POTENTIALLY_ELIGIBLE",
+      "identity": {
+        "homepage": "https://ac.tuwien.ac.at/team/stefan-szeider/",
+        "public_email": "sz@ac.tuwien.ac.at",
+        "orcid": "0000-0001-8994-1656",
+        "dblp_url": "https://dblp.org/pid/s/StefanSzeider.html",
+        "disambiguation_evidence": [
+          "TU Wien AC Group faculty page matches ORCID 0000-0001-8994-1656",
+          "Co-author of gaspers2012backdoors, samer2010algorithms, and arXiv:2202.08326"
+        ],
+        "verified_at": "2026-12-06T18:55:03+00:00"
+      },
+      "relevant_papers": [],
+      "discovered_at": "2026-12-06T18:55:03+00:00",
+      "updated_at": "2026-12-06T18:55:03+00:00",
+      "ranking": {
+        "components": {
+          "research_relevance": 28,
+          "connection_specificity": 24,
+          "reciprocal_value": 18,
+          "existing_relationship": 0,
+          "recency": 9
+        },
+        "total_score": 79,
+        "max_score": 100,
+        "eligibility_status": "POTENTIALLY_ELIGIBLE",
+        "eligible_for_direct_endorsement_outreach": false
+      }
+    },
+    "sebastian_ordyniak": {
+      "candidate_id": "sebastian_ordyniak",
+      "full_name": "Sebastian Ordyniak",
+      "affiliation": "School of Computer Science, University of Leeds",
+      "cluster": "sat_backdoors_and_parameterized_complexity",
+      "seed_source": "initial_assignment:2202.08326",
+      "existing_relationship": "NO_EXISTING_RELATIONSHIP",
+      "eligibility_status": "POTENTIALLY_ELIGIBLE",
+      "identity": {
+        "homepage": "https://eps.leeds.ac.uk/computing/staff/8786/dr-sebastian-ordyniak",
+        "public_email": "S.Ordyniak@leeds.ac.uk",
+        "orcid": "0000-0003-1935-651X",
+        "dblp_url": "https://dblp.org/pid/88/3220.html",
+        "disambiguation_evidence": [
+          "University of Leeds staff profile matches DBLP PID 88/3220 and ORCID 0000-0003-1935-651X",
+          "Co-author of arXiv:2202.08326 and arXiv:2509.04976"
+        ],
+        "verified_at": "2026-12-06T18:55:03+00:00"
+      },
+      "relevant_papers": [],
+      "discovered_at": "2026-12-06T18:55:03+00:00",
+      "updated_at": "2026-12-06T18:55:03+00:00",
+      "ranking": {
+        "components": {
+          "research_relevance": 27,
+          "connection_specificity": 23,
+          "reciprocal_value": 16,
+          "existing_relationship": 0,
+          "recency": 9
+        },
+        "total_score": 75,
+        "max_score": 100,
+        "eligibility_status": "POTENTIALLY_ELIGIBLE",
+        "eligible_for_direct_endorsement_outreach": false
+      }
+    },
+    "jan_dreier": {
+      "candidate_id": "jan_dreier",
+      "full_name": "Jan Dreier",
+      "affiliation": "Algorithms and Complexity Group, Institute of Logic and Computation, TU Wien",
+      "cluster": "sat_backdoors_and_parameterized_complexity",
+      "seed_source": "initial_assignment:2202.08326",
+      "existing_relationship": "NO_EXISTING_RELATIONSHIP",
+      "eligibility_status": "VERIFIED_ELIGIBLE",
+      "identity": {
+        "homepage": "https://ac.tuwien.ac.at/team/jan-niclas-dreier/",
+        "public_email": "jan.dreier@tuwien.ac.at",
+        "orcid": "0000-0002-2662-5303",
+        "disambiguation_evidence": [
+          "TU Wien AC Group team page matches ORCID 0000-0002-2662-5303",
+          "Co-author of arXiv:2202.08326 and STOC 2023/2025, FOCS 2024 papers"
+        ],
+        "verified_at": "2026-12-06T18:55:03+00:00"
+      },
+      "relevant_papers": [],
+      "discovered_at": "2026-12-06T18:55:03+00:00",
+      "updated_at": "2026-12-06T19:03:38+00:00",
+      "ranking": {
+        "components": {
+          "research_relevance": 24,
+          "connection_specificity": 22,
+          "reciprocal_value": 14,
+          "existing_relationship": 0,
+          "recency": 9
+        },
+        "total_score": 69,
+        "max_score": 100,
+        "eligibility_status": "VERIFIED_ELIGIBLE",
+        "eligible_for_direct_endorsement_outreach": true
+      }
+    }
+  }
+}

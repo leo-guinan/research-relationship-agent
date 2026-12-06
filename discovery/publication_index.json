@@ -1,0 +1,58 @@
+{
+  "updated_at": "2026-12-06T18:55:03+00:00",
+  "publications": {
+    "dreier2022depth": {
+      "paper_id": "dreier2022depth",
+      "title": "SAT Backdoors: Depth Beats Size",
+      "authors": [
+        "Jan Dreier",
+        "Sebastian Ordyniak",
+        "Stefan Szeider"
+      ],
+      "year": 2022,
+      "arxiv_id": "2202.08326",
+      "categories": [
+        "cs.DS"
+      ],
+      "submission_date": "2022-02-16",
+      "venue": "JCSS 142 (2024) / arXiv:2202.08326",
+      "url": "https://arxiv.org/abs/2202.08326",
+      "updated_at": "2026-12-06T18:55:03+00:00"
+    },
+    "mahlmann2021recursive": {
+      "paper_id": "mahlmann2021recursive",
+      "title": "Recursive Backdoors for SAT",
+      "authors": [
+        "Nikolas Mählmann",
+        "Sebastian Siebertz",
+        "Alexandre Vigny"
+      ],
+      "year": 2021,
+      "arxiv_id": "2102.04707",
+      "categories": [
+        "cs.LO",
+        "cs.DS"
+      ],
+      "submission_date": "2021-02-09",
+      "venue": "MFCS 2021",
+      "url": "https://arxiv.org/abs/2102.04707",
+      "updated_at": "2026-12-06T18:55:03+00:00"
+    },
+    "dreier2022csp": {
+      "paper_id": "dreier2022csp",
+      "title": "CSP Beyond Tractable Constraint Languages",
+      "authors": [
+        "Jan Dreier",
+        "Sebastian Ordyniak",
+        "Stefan Szeider"
+      ],
+      "year": 2022,
+      "arxiv_id": null,
+      "categories": [],
+      "submission_date": null,
+      "venue": "CP 2022 / Constraints 2023",
+      "url": "",
+      "updated_at": "2026-12-06T18:55:03+00:00"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+research_clusters:
+  - id: "sat_backdoors_and_parameterized_complexity"
+    name: "Parameterized Complexity, Strong SAT Backdoors, and Backdoor Depth"
+    manuscript_sections: ["sec:related", "sec:framework", "sec:ct001a"]
+    seed_researchers: ["Stefan Szeider", "Sebastian Ordyniak", "Jan Dreier", "Serge Gaspers", "Ryan Williams", "Carla Gomes"]
+    key_questions:
+      - "How does backdoor depth (decision-tree / component-decomposition depth) compare to backdoor-size enumeration exponent lambda = |B|/log2 N?"
+      - "Can backdoor depth provide a certified polynomial strategy after size-based strong Horn/2-SAT target failure?"
+      - "What are the acquisition-inclusive tradeoffs of finding depth-bounded backdoors vs size-bounded backdoors?"
+
+  - id: "treewidth_and_decomposition"
+    name: "Treewidth and Structural Decomposition"
+    manuscript_sections: ["sec:related", "sec:framework", "sec:ct001"]
+    seed_researchers: ["Stefan Szeider", "Sebastian Ordyniak"]
+    key_questions:
+      - "When does primal/incidence treewidth certification outperform or complement backdoor certification under acquisition-inclusive accounting?"
+
+  - id: "knowledge_compilation"
+    name: "Knowledge Compilation and Time-Space Tradeoffs"
+    manuscript_sections: ["sec:related", "sec:ct001", "sec:ct001a"]
+    seed_researchers: ["Adnan Darwiche"]
+    key_questions:
+      - "Where do compiled representations sit on the acquisition-inclusive (T, S, B) Pareto frontier against native incremental CDCL?"
+
+  - id: "incremental_cdcl"
+    name: "Incremental CDCL and Persistent Solver State"
+    manuscript_sections: ["sec:related", "sec:ct001a", "sec:discussion"]
+    seed_researchers: ["Armin Biere"]
+    key_questions:
+      - "Why does native IPASIR incremental CaDiCaL capture 2.0-11.2x reuse with zero external structural-probing tax, and when do syntactic upper-bound certificates still add value?"
+
+  - id: "algorithm_selection_and_metareasoning"
+    name: "Algorithm Selection, Computational Metareasoning, and Value of Information"
+    manuscript_sections: ["sec:related", "sec:clocks", "sec:economics"]
+    seed_researchers: ["Kevin Leyton-Brown", "Frank Hutter"]
+    key_questions:
+      - "When does the complete feature-acquisition cost of structural probing negate the downstream value of 100% accurate mechanism detection (Prop. 9 / HCT-A4)?"
+
+  - id: "historical_computation_and_clocks"
+    name: "Causal Event Histories, Logical Clocks, I/O Complexity, and Acquisition-Inclusive Accounting"
+    manuscript_sections: ["sec:clocks", "sec:discussion"]
+    seed_researchers: []
+    key_questions:
+      - "How do logical boundary-event histories (B, V, D) and structural clocks tau_Phi relate to pebble-game I/O complexity and causal provenance?"

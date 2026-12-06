@@ -1,0 +1,123 @@
+project:
+  name: "The Dynamics of Tractability"
+  full_title: "The Dynamics of Tractability: Observer-Relative Complexity, Structural Clocks, and Historical Computation"
+  researcher: "Leo Guinan"
+  affiliation: "Idea Nexus Ventures"
+  target_arxiv_category: "cs.CC"
+  cross_list_categories: ["cs.LO", "cs.AI", "cs.DS", "cs.PF"]
+  initialized_date: "2026-12-06"
+
+source_artifacts:
+  read_only: true
+  manuscript_root: "../dynamics-of-tractability/paper"
+  manuscript_tex: "../dynamics-of-tractability/paper/main.tex"
+  manuscript_pdf: "../dynamics-of-tractability/release/arxiv/dynamics-of-tractability.pdf"
+  bibliography: "../dynamics-of-tractability/paper/references.bib"
+  theory_dir: "../dynamics-of-tractability/theory"
+  novelty_matrix: "../dynamics-of-tractability/theory/novelty_matrix.md"
+  claim_registries:
+    ct001: "../dynamics-of-tractability/experiments/ct001/claim_registry_frozen.yaml"
+    ct001a: "../dynamics-of-tractability/experiments/ct001a/claim_registry_frozen.yaml"
+    td_v4_1: "../dynamics-of-tractability/evidence/manifests/td_v4_1_claim_registry_frozen.yaml"
+  reports:
+    ct001: "../ct001_tractability_chamber/reports/ct001_report.md"
+    ct001_negative: "../ct001_tractability_chamber/reports/negative_control_report.md"
+    ct001a: "../ct001a_robustness_audit/reports/ct001a_report.md"
+
+eligibility:
+  target_domain: "cs.CC"
+  window_lookback_years: 5
+  window_cooldown_months: 3
+  min_qualifying_papers: 3
+  allowed_states:
+    - "VERIFIED_ELIGIBLE"
+    - "POTENTIALLY_ELIGIBLE"
+    - "UNVERIFIED"
+    - "VERIFIED_INELIGIBLE"
+  require_verified_eligible_for_outreach: true
+
+ranking_weights:
+  research_relevance: 30
+  connection_specificity: 25
+  reciprocal_value: 20
+  existing_relationship: 15
+  recency: 10
+
+daily_budget:
+  max_new_profiles_screened: 15
+  max_deep_investigations: 5
+  max_papers_read: 5
+  max_qualified_recommendations: 3
+  max_primary_recommendations: 1
+
+outreach:
+  min_words: 120
+  max_words: 220
+  require_human_approval: true
+  allowed_states:
+    - "DISCOVERED"
+    - "RESEARCHED"
+    - "ELIGIBILITY_PENDING"
+    - "QUALIFIED"
+    - "DRAFT_READY"
+    - "APPROVED"
+    - "CONTACTED"
+    - "RESPONDED"
+    - "DECLINED"
+    - "ENDORSED"
+    - "CLOSED"
+
+relationship_types:
+  - "FOUNDATION"
+  - "EQUIVALENCE"
+  - "EXTENSION"
+  - "CONTRAST"
+  - "LIMITATION"
+  - "COUNTEREXAMPLE"
+  - "APPLICATION"
+  - "OPEN_QUESTION"
+
+existing_relationship_levels:
+  - "PERSONALLY_KNOWN"
+  - "PREVIOUSLY_CORRESPONDED"
+  - "GENUINE_MUTUAL_INTRO"
+  - "SHARED_COMMUNITY"
+  - "NO_EXISTING_RELATIONSHIP"
+
+graph:
+  node_types:
+    - "Researcher"
+    - "Paper"
+    - "Theorem"
+    - "Definition"
+    - "Algorithm"
+    - "ResearchQuestion"
+    - "ExperimentalFinding"
+    - "Institution"
+    - "ResearchGroup"
+    - "ManuscriptSection"
+  edge_types:
+    - "AUTHORED"
+    - "CITES"
+    - "SUPPORTS"
+    - "REPRODUCES"
+    - "EXTENDS"
+    - "CONTRADICTS"
+    - "LIMITS"
+    - "IMPLEMENTS"
+    - "EVALUATES"
+    - "RELATED_TO"
+    - "OPEN_QUESTION"
+    - "KNOWN_CONTACT"
+
+discovery_seeds:
+  - "Stefan Szeider"
+  - "Sebastian Ordyniak"
+  - "Jan Dreier"
+  - "Serge Gaspers"
+  - "Armin Biere"
+  - "Kevin Leyton-Brown"
+  - "Adnan Darwiche"
+  - "Frank Hutter"
+  - "Ryan Williams"
+  - "Carla Gomes"

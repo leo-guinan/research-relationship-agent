@@ -1,0 +1,101 @@
+{
+  "index_version": "1.0.0",
+  "indexed_date": "2026-12-06",
+  "policy": "Public-facing claims must follow CT-001A audited status and the final submission manuscript. Never promote retired or superseded claims.",
+  "active_claims": [
+    {
+      "id": "HCT-01",
+      "source": "CT-001",
+      "status": "SUPPORTED",
+      "summary": "Verified strong-backdoor (Horn/2-SAT) and bounded-treewidth certificates establish sound, complete polynomial remaining-work upper bounds O(2^|B| poly(N)) and O(2^(w+1) poly(N)) for |B|, w <= c log2 N without establishing polynomial acquisition costs."
+    },
+    {
+      "id": "HCT-A1",
+      "source": "CT-001A",
+      "status": "FALSIFIED_FOR_PYTHON_WRAPPERS__SUPPORTED_FOR_NATIVE_INCREMENTAL_CDCL",
+      "supersedes": "HCT-04",
+      "summary": "Removing ~3 ms subprocess overhead via exact-version in-process CaDiCaL 3.1.0 C++ FFI overturns CT-001's wall-clock win for Python backdoor/compilation wrappers (4.61-12.04 ms vs 1.01 ms native IPASIR at Q=16), while native incremental IPASIR CDCL retains a 2.03x-2.29x speedup on Family E and 3.8x-11.2x on scaled combinatorial recurring workloads."
+    },
+    {
+      "id": "HCT-A2",
+      "source": "CT-001A",
+      "status": "SUPPORTED",
+      "refines": "HCT-09",
+      "summary": "Replacing LIFO retrieval (|B|=4) with minimum certified backdoor size (B_MIN_SIZE, |B|=3) eliminates superset retention on Family G recovery with no detected recovery timing penalty (paired median ratio 0.9983x, p=0.867)."
+    },
+    {
+      "id": "HCT-A3",
+      "source": "CT-001A",
+      "status": "SUPPORTED",
+      "refines": "HCT-05",
+      "summary": "On CT-001A's 30-task in-process challenge, syntactic structural certificate changes achieve 100.0% Class A binary & mechanism detection accuracy (Brier 0.0047) vs 76.7%/50.0% for raw elapsed runtime (Brier 0.1851)."
+    },
+    {
+      "id": "HCT-A4",
+      "source": "CT-001A",
+      "status": "FALSIFIED_ON_SHORT_HORIZON_NET_REGRET",
+      "summary": "Charging complete feature-acquisition cost (594.48 ms warmup structural probing) causes combined_runtime_and_structural (656.09 ms net regret) to perform worse economically than coarse boundary_crossing_counts (210.48 ms) over short 4-5 query horizons."
+    },
+    {
+      "id": "HCT-A5",
+      "source": "CT-001A",
+      "status": "SUPPORTED",
+      "summary": "Across 9/9 scalable invalidation instances (n in {64,128,256}), logarithmic disjoint-pair regimes invalidate the prior artifact while preserving lambda <= 1.0, whereas superlogarithmic and linear regimes exceed lambda_target=1.0 with no alternative certified strategy."
+    },
+    {
+      "id": "HCT-06",
+      "source": "CT-001",
+      "status": "SUPPORTED",
+      "summary": "O(1) boundary crossings do not imply polynomial total computational expenditure (Prop. 5 / ADV-01)."
+    },
+    {
+      "id": "HCT-08",
+      "source": "CT-001",
+      "status": "SUPPORTED",
+      "summary": "When structural discovery fails or is expensive (linear treewidth, random 3-SAT, combinatorial benchmarks), acquisition cost eliminates economic advantage."
+    },
+    {
+      "id": "HCT-10",
+      "source": "CT-001",
+      "status": "SUPPORTED",
+      "summary": "Fresh conventional solving (CaDiCaL 3.1.0) strictly outperforms historical/backdoor discovery on random 3-SAT and nonrecurring combinatorial encodings (0% strong backdoor certification)."
+    }
+  ],
+  "retired_or_superseded_claims_do_not_promote": [
+    {
+      "id": "HCT-04",
+      "source": "CT-001",
+      "reason": "Superseded by HCT-A1: CT-001's wall-clock speedup of Python structural wrappers over Policy A was confounded by ~45-52x subprocess launch overhead."
+    },
+    {
+      "id": "CLM-008",
+      "source": "TD-v4.1",
+      "reason": "Falsified in EXP-011 (H3=False)."
+    },
+    {
+      "id": "CLM-013B-H6",
+      "source": "TD-v4.1",
+      "reason": "Falsified (0/12 profitable cells for Python degree-histogram canonicalization vs C++ CaDiCaL)."
+    },
+    {
+      "id": "CLM-014",
+      "source": "TD-v4.1",
+      "reason": "Downgraded in Phase 1.0 paired test (p > 0.05)."
+    },
+    {
+      "id": "CLM-018",
+      "source": "TD-v4.1",
+      "reason": "Retired in Phase 1.3 (tied simple edit frequency)."
+    },
+    {
+      "id": "CLM-021",
+      "source": "TD-v4.1",
+      "reason": "Falsified on primary sweep (H1.3.4=False)."
+    },
+    {
+      "id": "CLM-033",
+      "source": "TD-v4.1",
+      "reason": "Falsified in Phase 2.0 (full-stack overhead erased execution savings)."
+    }
+  ]
+}

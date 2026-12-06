@@ -1,0 +1,134 @@
+{
+  "manuscript_id": "dynamics-of-tractability-2026-12",
+  "title": "The Dynamics of Tractability: Observer-Relative Complexity, Structural Clocks, and Historical Computation",
+  "author": "Leo Guinan",
+  "affiliation": "Idea Nexus Ventures",
+  "date": "2026-12",
+  "primary_category": "cs.CC",
+  "cross_list_categories": ["cs.LO", "cs.AI", "cs.DS", "cs.PF"],
+  "authoritative_tex": "../dynamics-of-tractability/paper/main.tex",
+  "authoritative_pdf": "../dynamics-of-tractability/release/arxiv/dynamics-of-tractability.pdf",
+  "explicit_non_claims": [
+    "Does not resolve P versus NP.",
+    "Assigns no classical complexity class to individual finite instances.",
+    "Infers no asymptotic lower bounds for unrestricted SAT.",
+    "Does not claim universal algorithmic superiority.",
+    "Records physical energy strictly as unknown."
+  ],
+  "sections": [
+    {
+      "id": "sec:intro",
+      "number": "1",
+      "title": "Introduction",
+      "file": "sections/01_intro_related.tex",
+      "summary": "Frames observer-relative conditional tractability vs classical worst-case complexity; introduces three research questions (structural capability, observational informativeness, complete economics) and two-stage CT-001 -> CT-001A consolidation."
+    },
+    {
+      "id": "sec:related",
+      "number": "2",
+      "title": "Related Work",
+      "file": "sections/01_intro_related.tex",
+      "summary": "Positions work against classical/parameterized complexity, strong/weak SAT backdoors (Williams et al. 2003; Gaspers & Szeider 2012), treewidth DP (Samer & Szeider 2010), knowledge compilation (Darwiche & Marquis 2002), incremental SAT/IPASIR/CaDiCaL, amortization, I/O complexity, logical clocks, algorithm selection, and metareasoning."
+    },
+    {
+      "id": "sec:framework",
+      "number": "3",
+      "title": "Formal Framework",
+      "file": "sections/02_framework_clocks.tex",
+      "summary": "Definitions 1-7 (Problem Family, Observer Knowledge State, Certified Strategy Set, Remaining-Work Bound, Conditional Tractability, Reusable Conditional Tractability, Structural Transition) and Propositions 1-4 (Backdoor/Treewidth resolution, Certified Enumeration Exponent lambda=|B|/log2 N, Acquisition-Inclusive Complexity, Disjoint-Pair Strong Horn-Backdoor Lower Bound)."
+    },
+    {
+      "id": "sec:clocks",
+      "number": "4",
+      "title": "Structural Clocks and Boundary Complexity",
+      "file": "sections/02_framework_clocks.tex",
+      "summary": "Definitions 8-10 (Boundary-Event History (B,V,D), Structural Clock tau_Phi, Complete Acquisition-Inclusive Expenditure) and Propositions 5-9 (Boundary-Clock Insufficiency, Polynomial Clock Equivalence, Bounded Inter-Event Computation, Information-Projection Limitation, Economic Observation Condition)."
+    },
+    {
+      "id": "sec:methodology",
+      "number": "5",
+      "title": "Experimental Methodology",
+      "file": "sections/03_methodology_ct001.tex",
+      "summary": "Preregistered frozen phases CT-001 and CT-001A (20 paired seeds, SHA-256 commitments, SAT witness + Z3/RUP verification, Workload Families A-H and archived generator corrections)."
+    },
+    {
+      "id": "sec:ct001",
+      "number": "6",
+      "title": "Initial Findings: CT-001",
+      "file": "sections/03_methodology_ct001.tex",
+      "summary": "3,922 verified SAT witnesses, 5 Z3/RUP UNSAT checks, 12/12 adversarial guardrails; initial Family E amortization & (T,S) Pareto frontier (subsequently revised by CT-001A); Family G invalidation & LIFO hysteresis; 24-task prospective challenge; negative controls."
+    },
+    {
+      "id": "sec:ct001a",
+      "number": "7",
+      "title": "Robustness Audit: CT-001A",
+      "file": "sections/04_ct001a_economics.tex",
+      "summary": "9,200 verified SAT witnesses across 20 fresh seeds; three-way structural certification (HCT-A5); exact-version in-process C++ FFI CaDiCaL 3.1.0 removing 45-52x subprocess overhead (HCT-A1 falsified for Python wrappers, supported 2.0-11.2x for native IPASIR incremental CDCL); artifact-selection ablation eliminating LIFO superset retention (HCT-A2); scaled combinatorial workloads (0% strong backdoor certification)."
+    },
+    {
+      "id": "sec:economics",
+      "number": "8",
+      "title": "Economic Limits of Structural Observation",
+      "file": "sections/04_ct001a_economics.tex",
+      "summary": "7-feature boundary-clock ablation on 30-task in-process challenge: structural certificates hit 100% Class A detection (vs 76.7% raw runtime, HCT-A3), but charging 594.48 ms warmup probing yields worse net regret (656.09 ms) than coarse boundary counts (210.48 ms) on short horizons (HCT-A4 falsified)."
+    },
+    {
+      "id": "sec:discussion",
+      "number": "9",
+      "title": "Discussion",
+      "file": "sections/05_discussion_limitations_conclusion.tex",
+      "summary": "Synthesizes engineering of persistent knowledge states vs classical complexity; contrasts native IPASIR CDCL reuse against syntactic certification overheads."
+    },
+    {
+      "id": "sec:limitations",
+      "number": "10",
+      "title": "Limitations and Open Questions",
+      "file": "sections/05_discussion_limitations_conclusion.tex",
+      "summary": "12 explicit limitations including Class A detection vs Class C forecasting, constructed workloads, Python vs C++ asymmetry, small challenge sizes, non-industrial benchmarks, unknown energy, and unresolved P vs NP."
+    },
+    {
+      "id": "sec:conclusion",
+      "number": "11",
+      "title": "Conclusion",
+      "file": "sections/05_discussion_limitations_conclusion.tex",
+      "summary": "Summary of formal framework, two-stage audited empirical findings, and reproducibility artifacts."
+    },
+    {
+      "id": "app:proofs",
+      "number": "A",
+      "title": "Complete Sequential Proofs of Propositions 1-9",
+      "file": "appendices/appendices.tex",
+      "summary": "Sequential formal proofs for Propositions 1 through 9."
+    },
+    {
+      "id": "app:neg",
+      "number": "B",
+      "title": "Negative Controls and Adversarial Guardrails Summary",
+      "file": "appendices/appendices.tex",
+      "summary": "Family F random 3-SAT negative controls and ADV-01..ADV-12 guardrail outcomes."
+    }
+  ],
+  "definitions": [
+    {"id": "Def.1", "name": "Problem Family and Input Size", "section": "sec:framework"},
+    {"id": "Def.2", "name": "Observer Knowledge State", "section": "sec:framework"},
+    {"id": "Def.3", "name": "Certified Strategy Set", "section": "sec:framework"},
+    {"id": "Def.4", "name": "Remaining-Work Bound", "section": "sec:framework"},
+    {"id": "Def.5", "name": "Conditional Tractability", "section": "sec:framework"},
+    {"id": "Def.6", "name": "Reusable Conditional Tractability", "section": "sec:framework"},
+    {"id": "Def.7", "name": "Structural Transition", "section": "sec:framework"},
+    {"id": "Def.8", "name": "Boundary-Event History", "section": "sec:clocks"},
+    {"id": "Def.9", "name": "Structural Clock", "section": "sec:clocks"},
+    {"id": "Def.10", "name": "Complete Acquisition-Inclusive Expenditure", "section": "sec:clocks"}
+  ],
+  "propositions": [
+    {"id": "Prop.1", "name": "Conditional Polynomial Backdoor and Treewidth Resolution", "status": "established", "section": "sec:framework"},
+    {"id": "Prop.2", "name": "Certified Enumeration Exponent", "status": "direct_corollary", "section": "sec:framework"},
+    {"id": "Prop.3", "name": "Acquisition-Inclusive Complexity", "status": "established", "section": "sec:framework"},
+    {"id": "Prop.4", "name": "Designated-Subclass Disjoint-Pair Lower Bound", "status": "audited_corollary", "section": "sec:framework"},
+    {"id": "Prop.5", "name": "Boundary-Clock Insufficiency", "status": "constructed_counterexample", "section": "sec:clocks"},
+    {"id": "Prop.6", "name": "Polynomial Clock Equivalence", "status": "sufficient_condition", "section": "sec:clocks"},
+    {"id": "Prop.7", "name": "Bounded Inter-Event Computation", "status": "direct_corollary", "section": "sec:clocks"},
+    {"id": "Prop.8", "name": "Information-Projection Limitation", "status": "constructed_counterexample", "section": "sec:clocks"},
+    {"id": "Prop.9", "name": "Economic Observation Condition", "status": "applied_metareasoning", "section": "sec:clocks"}
+  ]
+}

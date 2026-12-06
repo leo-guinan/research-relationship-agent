@@ -1,0 +1,11 @@
+{"node_id": "res:stefan_szeider", "node_type": "Researcher", "label": "Stefan Szeider", "metadata": {"orcid": "0000-0001-8994-1656"}, "created_at": "2026-12-06T18:55:03+00:00"}
+{"node_id": "res:sebastian_ordyniak", "node_type": "Researcher", "label": "Sebastian Ordyniak", "metadata": {"orcid": "0000-0003-1935-651X"}, "created_at": "2026-12-06T18:55:03+00:00"}
+{"node_id": "res:jan_dreier", "node_type": "Researcher", "label": "Jan Dreier", "metadata": {"orcid": "0000-0002-2662-5303"}, "created_at": "2026-12-06T18:55:03+00:00"}
+{"node_id": "inst:tu_wien", "node_type": "Institution", "label": "TU Wien", "metadata": {}, "created_at": "2026-12-06T18:55:03+00:00"}
+{"node_id": "inst:univ_leeds", "node_type": "Institution", "label": "University of Leeds", "metadata": {}, "created_at": "2026-12-06T18:55:03+00:00"}
+{"node_id": "paper:2202.08326", "node_type": "Paper", "label": "SAT Backdoors: Depth Beats Size (Dreier, Ordyniak, Szeider, 2022/2024)", "metadata": {}, "created_at": "2026-12-06T18:55:03+00:00"}
+{"node_id": "paper:2102.04707", "node_type": "Paper", "label": "Recursive Backdoors for SAT (Mählmann, Siebertz, Vigny, 2021)", "metadata": {}, "created_at": "2026-12-06T18:55:03+00:00"}
+{"node_id": "paper:gaspers2012", "node_type": "Paper", "label": "Backdoors to Satisfaction (Gaspers & Szeider, 2012)", "metadata": {}, "created_at": "2026-12-06T18:55:03+00:00"}
+{"node_id": "sec:related", "node_type": "ManuscriptSection", "label": "Section 2: Related Work", "metadata": {}, "created_at": "2026-12-06T18:55:03+00:00"}
+{"node_id": "sec:framework", "node_type": "ManuscriptSection", "label": "Section 3: Formal Framework (Props. 1, 2, 4)", "metadata": {}, "created_at": "2026-12-06T18:55:03+00:00"}
+{"node_id": "sec:ct001a", "node_type": "ManuscriptSection", "label": "Section 7: Robustness Audit CT-001A (HCT-A5)", "metadata": {}, "created_at": "2026-12-06T18:55:03+00:00"}
